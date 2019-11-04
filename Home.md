@@ -5,4 +5,4 @@ Welcome to the Robinhood-Clone-FSP wiki!
 * [Schema](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Schema)
 * [Sample State](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Sample-State)
 * [Frontend Routes & Components](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Frontend-Routes)
-* [Backend Routes](https://github.com/lisaw97/robinhood-fsp-clone/wiki/_new)
+* [Backend Routes](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Backend-Routes)
