@@ -5,9 +5,7 @@
       1: {
         id: 1,
         username: "rich",
-        email: "rich@gmail.com",
-        stockIds: [2, 3],
-        watchListIds: [4, 5],      
+        email: "rich@gmail.com"    
       },
     },
     stocks: {
@@ -15,19 +13,19 @@
         id: 1,
         company_name: "Amazon",
         ticker: "AMZN",
-        authorId: 1,
+        user_id: 1,
       },
       2: {
         id: 2,
         company_name: "Alphabet",
         ticker: "GOOGL",
-        authorId: 1,
+        user_id: 1,
       },
       3: {
         id: 3,
         company_name: "Visa",
         ticker: "V",
-        authorId: 1,
+        user_id: 1,
       }
     },
     transactions: {
