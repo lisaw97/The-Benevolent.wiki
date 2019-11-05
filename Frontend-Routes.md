@@ -24,8 +24,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `TransactionsForm`
 * `/stocks/:stockId`
   * `StockShow`
-* `/stocks/:stockId/edit`
-  * `TransactionForm`
 * `/portfolio`
   * `StockIndex`
      * `StockIndexItem`
