@@ -5,7 +5,9 @@
 |-------------------	|-----------	|---------------------------	|
 | `id`              	| integer   	| not null, primary key     	|
 | `username`        	| string    	| not null, indexed, unique 	|
-| `email`           	| string    	| not null, indexed, unique 	|
+| `email`           	| string    	| not null                  	|
+| `first_name`        	| string    	| not null                  	|
+| `last_name`           | string    	| not null                  	|
 | `password_digest` 	| string    	| not null                  	|
 | `session_token`   	| string    	| not null, indexed, unique 	|
 | `created_at`      	| datetime  	| not null                  	|
@@ -18,8 +20,9 @@
 | column name  	| data type 	| details                   	|
 |--------------	|-----------	|---------------------------	|
 | `id`          | integer   	| not null, primary key     	|
-| `company_name`| string    	| not null|
+| `company_name`| string    	| not null                      |
 | `ticker`      | string    	| not null, indexed, unique 	|
+| `description` | string    	| not null              	|
 * index on `ticker, unique: true`
 
 ### `transactions`
@@ -40,7 +43,7 @@
 |-----------------------	|-----------	|--------------------------------       |
 | `id`                  	| integer   	| not null, primary key 	        |
 | `user_id`             	| integer   	| not null, indexed, foreign key     	|
-| `balance`        	        | float     	| not null              	        |
+| `buying_power`                | float     	| not null              	        |
 * `user_id` references `users`
 * index on `user_id`
 
@@ -53,4 +56,15 @@
 * `user_id` references `users`
 * `stock_id` references `stocks`
 * index on `user_id`
+* index on `stock_id`
+
+### `historic_prices`
+| column name    	| data type 	| details                   	|
+|----------------	|-----------	|---------------------------	|
+| `id`           	| integer   	| not null, primary key     	|
+| `stock_id`     	| integer   	| not null, indexed, unique 	|
+| `date`         	| date      	| not null                  	|
+| `time`         	| time      	| not null                  	|
+| `market_price` 	| float     	| not null                  	|
+* `stock_id` references `stocks`
 * index on `stock_id`
