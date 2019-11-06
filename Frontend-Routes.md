@@ -18,6 +18,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/users/:userId`
   * `PortfolioComponent`
+  * `WatchlistComponent`
   * `StockIndex`
      * `StockIndexItem`
 * `/stocks/new`
