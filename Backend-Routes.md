@@ -20,3 +20,8 @@
 ### **`transactions`**
 * `GET /api/transactions` - returns relevant transactions (filtered by data/params)
 * `POST /api/transactions` - creates a transaction
+
+### **`watchlist`**
+* `GET /api/watchlists` - returns relevant stocks on watchlist (filtered by data/params)
+* `POST /api/watchlists` - add stock to watchlist
+* `DELETE /api/watchlists` - remove stock from watchlist
