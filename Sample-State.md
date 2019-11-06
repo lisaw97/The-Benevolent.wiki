@@ -11,28 +11,28 @@
     stocks: {
       1: {
         id: 1,
-        company_name: "Amazon",
+        companyName: "Amazon",
         ticker: "AMZN",
-        user_id: 1,
+        userId: 1,
       },
       2: {
         id: 2,
-        company_name: "Alphabet",
+        companyName: "Alphabet",
         ticker: "GOOGL",
-        user_id: 1,
+        userId: 1,
       },
       3: {
         id: 3,
-        company_name: "Visa",
+        companyName: "Visa",
         ticker: "V",
-        user_id: 1,
+        userId: 1,
       }
     },
     transactions: {
       1: {
         id: 1,
-        user_id: 1,
-        stock_id: 1,
+        userId: 1,
+        stockId: 1,
         shares: 4,
         price: 1783.53
       }
@@ -40,25 +40,25 @@
     portfolio: {
       1: {
         id: 1,
-        user_id: 1,
+        userId: 1,
         balance: 1234522.24
       }
     },
     watchlist: {
       1: {
         id: 1,
-        stock_id: 10,
-        user_id: 1
+        stockId: 10,
+        userId: 1
       },
       2: {
         id: 2,
-        stock_id: 12,
-        user_id: 1
+        stockId: 12,
+        userId: 1
       },
       3: {
         id: 3,
-        stock_id: 23,
-        user_id: 1
+        stockId: 23,
+        userId: 1
       }
     }
   },
