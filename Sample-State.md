@@ -4,8 +4,10 @@
     users: {
       1: {
         id: 1,
-        username: "rich",
-        email: "rich@gmail.com"    
+        username: "veryRich123",
+        email: "rich@gmail.com"
+        first_name: "very"
+        last_name: "rich"
       },
     },
     stocks: {
@@ -41,7 +43,7 @@
       1: {
         id: 1,
         userId: 1,
-        balance: 1234522.24
+        buyingPower: 1234522.24
       }
     },
     watchlist: {
@@ -60,7 +62,16 @@
         stockId: 23,
         userId: 1
       }
-    }
+    },
+    historicPrices: {
+      1: {
+        id: 1,
+        stockId: 1,
+        date: '01/01/2010',
+        time: '01:22',
+        marketPrice: 1763.23,
+      }
+    },
   },
   ui: {
     loading: true/false
