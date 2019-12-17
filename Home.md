@@ -1,5 +1,5 @@
 # The Benevolent Design Documents
-[Live Demo](https://rh-robinhood-clone.herokuapp.com/)
+[Live Demo](https://the-benevolent.herokuapp.com/#/)
 
 A single-page Robinhood clone, where users can obtain company information, recent news, and current and historical market prices of stocks listed on US stock exchanges and perform buy/sell transactions on those stocks.
 
